@@ -2,7 +2,7 @@
 # PlanniX
 
 ## Project Description
-This is a simple To-Do Application built using HTML, CSS, and JavaScript.
+PlanniX is a smart and responsive task management web app designed to help users plan daily tasks, track progress, manage schedules with a calendar, and stay organized.
 
 ## API Used
 https://jsonplaceholder.typicode.com/todos?_limit=10

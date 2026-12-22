@@ -890,6 +890,7 @@ calendarTaskList.addEventListener("click", (event) => {
     }
 });
 
+
 // ==============================
 // PROFILE AVATAR AND DASHBOARD
 // ==============================
@@ -902,7 +903,7 @@ function updateDashboardTitle(name) {
     }
 
     if (profileDisplayName) {
-        profileDisplayName.textContent = name || "Apon";
+        profileDisplayName.textContent = name || "My Profile";
     }
 }
 

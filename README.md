@@ -1,5 +1,5 @@
 
-# Plannix
+# PlanniX
 
 ## Project Description
 This is a simple To-Do Application built using HTML, CSS, and JavaScript.
